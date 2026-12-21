@@ -18,8 +18,6 @@ Each notebook focuses on a different application and demonstrates how computer v
   - [9. Hajj Crowd Density Analysis](#9-hajj-crowd-density-analysis)
   - [10. Medical Screening Classifier](#10-medical-screening-classifier)
 - [Technologies](#technologies)
-- [How to Run](#how-to-run)
-- [Repository Structure](#repository-structure)
 - [Notes](#notes)
 - [Author](#author)
 
