@@ -257,74 +257,10 @@ Google Colab is a convenient way to run the notebooks without setting up a local
 6. Upload or mount any required images, videos, or datasets when prompted.
 7. Install any additional packages specified in the notebook.
 
-### Option 2: Run Locally
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/tarekfahim-a11y/Computer-vision.git
-cd Computer-vision
-```
-
-**2. Create and activate a virtual environment (recommended)**
-
-Windows:
-
-```bash
-python -m venv venv
-venv\Scripts\activate
-```
-
-Linux / macOS:
-
-```bash
-python3 -m venv venv
-source venv/bin/activate
-```
-
-**3. Install Jupyter Notebook**
-
-```bash
-pip install notebook
-```
-
-**4. Install the dependencies**
-
-Install the libraries required by the notebook you intend to run. For example, if the notebook imports OpenCV and the other common libraries:
-
-```bash
-pip install opencv-python numpy matplotlib scikit-image scikit-learn
-```
-
-Deep-learning notebooks may require additional frameworks and compatible versions. Follow the setup instructions inside the relevant notebook.
-
-**5. Start Jupyter Notebook**
-
-```bash
-jupyter notebook
-```
 
 Open the desired `.ipynb` file in the browser and execute its cells from top to bottom.
 
-## Repository Structure
 
-```text
-Computer-vision/
-│
-├── 1_document_scanner.ipynb
-├── 2_lane_detector.ipynb
-├── 2_lane_detector_result_video.mp4
-├── 3_panorama_stitcher.ipynb
-├── 4_coin_counter.ipynb
-├── 7_parking_occupancy.ipynb
-├── 8_fruit_sizer.ipynb
-├── 10_hdr_fusion.ipynb
-├── Project14_Arabic_OCR_Reader.ipynb
-├── Project17_Hajj_Crowd_Density.ipynb
-├── Project18_Medical_Screening_Classifier.ipynb
-│
-└── README.md
-```
 
 ## Notes
 
@@ -341,6 +277,3 @@ Computer-vision/
 - GitHub: [@tarekfahim-a11y](https://github.com/tarekfahim-a11y)
 - Repository: [Computer Vision Projects](https://github.com/tarekfahim-a11y/Computer-vision)
 
----
-
-If you find this repository useful, feel free to ⭐ star it!
